@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="260" viewBox="0 0 1200 260" role="img" aria-label="José Carlos Vilaseca, Fullstack Developer">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#0b0b0d"/>
+      <stop offset="1" stop-color="#17140e"/>
+    </linearGradient>
+    <linearGradient id="gold" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#f3c871"/>
+      <stop offset="1" stop-color="#c98f2c"/>
+    </linearGradient>
+    <pattern id="grid" width="28" height="28" patternUnits="userSpaceOnUse">
+      <path d="M28 0H0V28" fill="none" stroke="#E8B04A" stroke-opacity="0.06"/>
+    </pattern>
+  </defs>
+  <rect width="1200" height="260" rx="18" fill="url(#bg)"/>
+  <rect width="1200" height="260" rx="18" fill="url(#grid)"/>
+  <g fill="none" stroke="#E8B04A" stroke-opacity="0.35" stroke-width="1.5">
+    <path d="M940 40 L1080 40 L1140 100 L1140 220"/>
+    <path d="M980 70 L1060 70 L1110 120 L1110 220"/>
+    <circle cx="1080" cy="40" r="4" fill="#E8B04A" fill-opacity="0.6"/>
+    <circle cx="1110" cy="120" r="4" fill="#E8B04A" fill-opacity="0.6"/>
+  </g>
+  <text x="70" y="112" font-family="Segoe UI, Ubuntu, Helvetica, Arial, sans-serif" font-size="54" font-weight="700" fill="url(#gold)">José Carlos Vilaseca</text>
+  <text x="72" y="160" font-family="Segoe UI, Ubuntu, Helvetica, Arial, sans-serif" font-size="26" fill="#e6e1d6">Fullstack Developer · .NET / C# · React + TypeScript</text>
+  <text x="72" y="204" font-family="SFMono-Regular, Consolas, Menlo, monospace" font-size="18" fill="#E8B04A" fill-opacity="0.8">&gt; currently building @ Avangenio_</text>
+</svg>
