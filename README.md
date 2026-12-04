@@ -4,7 +4,7 @@
 
 <p align="center">
   <a href="https://portfolio-nine-olive-97.vercel.app"><img src="https://img.shields.io/badge/Portfolio-0b0b0d?style=for-the-badge&logo=vercel&logoColor=E8B04A" alt="Portfolio"/></a>
-  <a href="https://www.linkedin.com/in/jose-vilaseca-15b738290/"><img src="https://img.shields.io/badge/LinkedIn-0b0b0d?style=for-the-badge&logo=linkedin&logoColor=E8B04A" alt="LinkedIn"/></a>
+  <a href="https://www.linkedin.com/in/jose-vilaseca/"><img src="https://img.shields.io/badge/LinkedIn-0b0b0d?style=for-the-badge&logo=linkedin&logoColor=E8B04A" alt="LinkedIn"/></a>
   <a href="mailto:josevilaseca103@gmail.com"><img src="https://img.shields.io/badge/Email-0b0b0d?style=for-the-badge&logo=gmail&logoColor=E8B04A" alt="Email"/></a>
 </p>
 
