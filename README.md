@@ -3,7 +3,7 @@
 </p>
 
 <p align="center">
-  <a href="https://portfolio-nine-olive-97.vercel.app"><img src="https://img.shields.io/badge/Portfolio-0b0b0d?style=for-the-badge&logo=vercel&logoColor=E8B04A" alt="Portfolio"/></a>
+  <a href="https://jose-vilaseca.vercel.app"><img src="https://img.shields.io/badge/Portfolio-0b0b0d?style=for-the-badge&logo=vercel&logoColor=E8B04A" alt="Portfolio"/></a>
   <a href="https://www.linkedin.com/in/jose-vilaseca/"><img src="https://img.shields.io/badge/LinkedIn-0b0b0d?style=for-the-badge&logo=linkedin&logoColor=E8B04A" alt="LinkedIn"/></a>
   <a href="mailto:josevilaseca103@gmail.com"><img src="https://img.shields.io/badge/Email-0b0b0d?style=for-the-badge&logo=gmail&logoColor=E8B04A" alt="Email"/></a>
 </p>
@@ -63,7 +63,7 @@ Computer Engineer (CUJAE, Havana) and **Fullstack Developer at [Avangenio](https
 
 | Project | What it is | Stack |
 |---|---|---|
-| [**portfolio**](https://github.com/Piseis/portfolio) | My personal site, bilingual (ES/EN) with downloadable CV · [live](https://portfolio-nine-olive-97.vercel.app) | Astro · TypeScript |
+| [**portfolio**](https://github.com/Piseis/portfolio) | My personal site, bilingual (ES/EN) with downloadable CV · [live](https://jose-vilaseca.vercel.app) | Astro · TypeScript |
 | **card-games** <sub>(private, WIP)</sub> | Real-time multiplayer card games (poker first) with a 3D table | Turborepo · React · Three.js · Socket.IO |
 | [**gamor**](https://github.com/Piseis/gamor) | Game-streaming platform UI: streamer discovery and "stream parties" | React 19 · Vite · React Hook Form · Zod |
 | [**string-weight-analyzer**](https://github.com/Piseis/string-weight-analyzer) | Multi-threaded client/server over TCP sockets that scores 1M+ strings | Python (stdlib only) |
